@@ -14,6 +14,10 @@
 5. [组件文档API部分规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%BB%84%E4%BB%B6%E6%96%87%E6%A1%A3API%E9%83%A8%E5%88%86%E8%A7%84%E8%8C%83) - [ElsaOOo](https://github.com/ElsaOOo)
 6. [编码规范&提交规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83&%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83) - 待认领
 
+文档的建设参考：
+- [Github Docs](https://github.com/github/docs)
+- [K8s Community](https://github.com/kubernetes/community)
+
 # 其他
 
 1. [DevUI CLI 功能介绍](https://github.com/DevCloudFE/vue-devui/wiki/DevUI-CLI-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D) - [RootWater](https://gitee.com/RootWater)
