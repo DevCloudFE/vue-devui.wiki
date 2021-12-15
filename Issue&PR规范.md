@@ -1,4 +1,4 @@
-1. issue模板
+1. issue模板 - [whylost](https://github.com/whylost)
 1. commit规范
 1. PR检视者
 1. PR合入规则
