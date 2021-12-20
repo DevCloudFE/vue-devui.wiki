@@ -7,6 +7,8 @@
 
 # 开源流程和规范
 
+[开源流程和规范建设](https://github.com/DevCloudFE/vue-devui/wiki/%E5%BC%80%E6%BA%90%E6%B5%81%E7%A8%8B%E5%92%8C%E8%A7%84%E8%8C%83%E5%BB%BA%E8%AE%BE)
+
 1. [Issue&PR规范](https://github.com/DevCloudFE/vue-devui/wiki/Issue&PR%E8%A7%84%E8%8C%83) - 待认领
 2. [新版本发布流程](https://github.com/DevCloudFE/vue-devui/wiki/%E6%96%B0%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
 3. [组件 demo 和 api 设计规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%BB%84%E4%BB%B6-demo-%E5%92%8C-api-%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83) - 待认领
