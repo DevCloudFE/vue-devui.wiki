@@ -142,17 +142,27 @@ export default defineComponent({
       type: Function as unknown as () => ((event: MouseEvent) => void)
     }
   },
-  setup(props, ctx) { // 逻辑
+  setup(props, { slots }) { // 逻辑
     const { type, btnClick } = props;
 
     return () => {
       return <button
         type={type}
         onClick={btnClick}
-      >{ ctx.slots.default?.() }</button>
+      >{ slots.default?.() }</button>
     }
   },
 })
+```
+
+还可以使用`renderSlot`方法：
+
+```
+import { renderSlot } from 'vue'
+
+<button>
+  { renderSlot(slots, 'default') }
+</button>
 ```
 
 ## 插槽传参
@@ -187,6 +197,16 @@ ctx.slots.mySlot(item)
 ```
 
 的方式给插槽传入参数。
+
+或者使用`renderSlot`方法，第三个参数就是要传给插槽的参数：
+
+```
+import { renderSlot, useSlots } deom 'vue'
+
+<button>
+  { renderSlot(useSlots(), 'mySlot', item) }
+</button>
+```
 
 ## `v-model`双向绑定
 
