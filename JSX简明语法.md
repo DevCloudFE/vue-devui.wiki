@@ -173,15 +173,17 @@ import { renderSlot } from 'vue'
 
 `JSX`写法：
 
+```vue
 <d-tree data={data}>
   {{
     mySlot: (item: TreeItem) => (item.open ? <IconOpen /> : <IconClose />),
   }}
 </d-tree>
+```
 
 `SFC`写法：
 
-```
+```vue
 <d-tree :data="data">
   <template #mySlot="item">
     <IconOpen v-if="item.open" />
