@@ -188,6 +188,44 @@ ctx.slots.mySlot(item)
 
 的方式给插槽传入参数。
 
+## `v-model`双向绑定
+
+1.绑定`modelValue`
+
+这种情况比较简单
+
+`JSX`写法：
+
+```vue
+<d-flexible-overlay v-model={menuShow.value}>
+</d-flexible-overlay>
+```
+
+`SFC`写法：
+
+```vue
+<d-flexible-overlay v-model="menuShow">
+</d-flexible-overlay>
+```
+
+2.绑定自定义名称
+
+比如绑定`visible`，JSX中不能直接用`v-model:visible`的语法，需要传入一个数组`[menuShow.value, 'visible']`，数组的第二个参数就是要绑定的自定义名称。
+
+`JSX`写法：
+
+```vue
+<d-flexible-overlay v-model={[menuShow.value, 'visible']}>
+</d-flexible-overlay>
+```
+
+`SFC`写法：
+
+```vue
+<d-flexible-overlay v-model:visible="menuShow">
+</d-flexible-overlay>
+```
+
 # 参考
 
 [Vue 3 Babel JSX 插件](https://github.com/vuejs/jsx-next/blob/dev/packages/babel-plugin-jsx/README-zh_CN.md)
