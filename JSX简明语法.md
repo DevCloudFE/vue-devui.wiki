@@ -248,6 +248,28 @@ import { renderSlot, useSlots } deom 'vue'
 </d-flexible-overlay>
 ```
 
+## 修饰符
+
+jsx中给事件增加修饰符需要借助`withModifiers`方法。
+
+```
+import { withModifiers, defineComponent } from "vue";
+
+const App = defineComponent({
+  setup() {
+    const count = ref(0);
+
+    const inc = () => {
+      count.value++;
+    };
+
+    return () => (
+      <div onClick={withModifiers(inc, ["self"])}>{count.value}</div>
+    );
+  },
+});
+```
+
 # 参考
 
 [Vue 3 Babel JSX 插件](https://github.com/vuejs/jsx-next/blob/dev/packages/babel-plugin-jsx/README-zh_CN.md)
