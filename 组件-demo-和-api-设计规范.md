@@ -6,7 +6,15 @@
 
 ## 5 组件目录/文件规范
 
-### 目录整体结构
+1. 整体目录结构
+2. 组件文件`my-component.tsx`
+3. 组件入口文件`index.ts`
+4. 组件类型文件规范`my-component-types.ts`
+5. Composable规范`useMyComponent.ts`
+6. 样式文件规范`my-component.scss`
+7. 单元测试文件规范`my-component.spec.ts`
+
+### 5.1 目录整体结构
 
 ```
 my-component
@@ -23,7 +31,7 @@ my-component
    └── my-component.tsx       // 组件
 ```
 
-### 组件文件`my-component.tsx`
+### 5.2 组件文件`my-component.tsx`
 
 ```ts
 import { defineComponent, toRefs } from 'vue';
@@ -51,7 +59,7 @@ export default defineComponent({
 });
 ```
 
-### 组件入口文件`index.ts`
+### 5.3 组件入口文件`index.ts`
 
 ```ts
 import type { App } from 'vue';
@@ -71,7 +79,7 @@ export default {
 };
 ```
 
-### 组件类型文件规范`my-component-types.ts`
+### 5.4 组件类型文件规范`my-component-types.ts`
 
 ```ts
 import { PropType, ExtractPropTypes } from 'vue';
@@ -90,7 +98,7 @@ export const myComponentProps = {
 export type MyComponentProps = ExtractPropTypes<typeof myComponentProps>;
 ```
 
-### Composable规范`useMyComponent.ts`
+### 5.5 Composable规范`useMyComponent.ts`
 
 ```ts
 import { ref } from 'vue';
@@ -106,7 +114,7 @@ export default function useMyComponent(myUseParam) {
 }
 ```
 
-### 样式文件规范`my-component.scss`
+### 5.6 样式文件规范`my-component.scss`
 
 ```scss
 @import '../../styles-var/devui-var.scss';
@@ -116,7 +124,7 @@ export default function useMyComponent(myUseParam) {
 }
 ```
 
-### 单元测试文件规范`my-component.spec.ts`
+### 5.7 单元测试文件规范`my-component.spec.ts`
 
 ```ts
 import { mount, DOMWrapper } from '@vue/test-utils';
