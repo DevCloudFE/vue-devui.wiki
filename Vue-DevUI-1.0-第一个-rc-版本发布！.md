@@ -6,15 +6,9 @@
 npm i vue-devui@1.0.0-rc.0
 ```
 
-自检清单：
-1. 单元测试是否通过
-2. `ESLint`/`StyleLint`是否清零
-3. `api`/`demo`是否优化
-4. 中英文文档是否完善
-
 ## 1.0 版本范围
 
-1. 包含 40 个高质量的组件，100% 单元测试覆盖率
+1. 包含 50 个高质量的组件，100% 单元测试覆盖率
 2. 支持主题定制，内置 7 种漂亮的主题
 3. 支持国际化
 4. 支持按需引入
@@ -22,65 +16,75 @@ npm i vue-devui@1.0.0-rc.0
 6. 支持`Nuxt3`
 7. 支持`unplugin-vue-components`
 
-包含 40 个组件：
+包含 50 个组件：
 
 通用 8
 
-- Button 按钮
-- Fullscreen 全屏
-- Icon 图标
-- Overlay 遮罩层
-- Panel 面板
-- Ripple 水波纹
-- Search 搜索
-- Status 状态
+1. Button 按钮
+1. Fullscreen 全屏
+1. Icon 图标
+1. Overlay 遮罩层
+1. Panel 面板
+1. Ripple 水波纹
+1. Search 搜索
+1. Status 状态
 
-导航 1
+导航 3
 
-- Pagination 分页
+1. Dropdown 下拉菜单
+1. Pagination 分页
+1. Tabs 选项卡
 
-反馈 7
+反馈 9
 
-- Alert 警告
-- Loading 加载提示
-- Modal 弹窗
-- Notification 全局通知
-- Popover 悬浮提示
-- Readtip 阅读提示
-- Result 结果
+1. Alert 警告
+1. Drawer 抽屉板
+1. Loading 加载提示
+1. Modal 弹窗
+1. Notification 全局通知
+1. Popover 悬浮提示
+1. Readtip 阅读提示
+1. Result 结果
+1. Tooltip 提示
 
-数据录入 10
+数据录入 14
 
-- AutoComplete 自动补全
-- Checkbox 复选框
-- EditableSelect 可输入下拉选择框
-- Input 输入框
-- Radio 单选框
-- Slider 滑块
-- Switch 开关
-- TagInput 标签输入框
-- Textarea 多行文本框
-- Upload 上传
+1. AutoComplete 自动补全
+1. Checkbox 复选框
+1. DatePicker 日期选择器
+1. EditableSelect 可输入下拉选择框
+1. Form 表单
+1. Input 输入框
+1. InputNumber 数字输入框
+1. Radio 单选框
+1. Select 下拉框
+1. Slider 滑块
+1. Switch 开关
+1. Textarea 多行文本框
+1. Upload 上传
 
-数据展示 11
+数据展示 14
 
-- Avatar 头像
-- Badge 徽标
-- Card 卡片
-- Comment 评论
-- Countdown 倒计时
-- ImagePreview 图片预览
-- Progress 进度条
-- Rate 评分
-- Skeleton 骨架屏
-- Statistic 统计数值
-- Timeline 时间线
+1. Avatar 头像
+1. Badge 徽标
+1. Card 卡片
+1. Comment 评论
+1. Countdown 倒计时
+1. ImagePreview 图片预览
+1. Progress 进度条
+1. Rate 评分
+1. Skeleton 骨架屏
+1. Statistic 统计数值
+1. Table 表格
+1. Tag 标签
+1. Timeline 时间线
+1. Tree 树
 
 布局 3
 
-- Grid 栅格
-- Layout 布局
-- Splitter 分割器
+1. Grid 栅格
+1. Layout 布局
+1. Splitter 分割器
 
 ## 2.0 版本规划
 
