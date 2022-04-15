@@ -90,46 +90,33 @@ npm i vue-devui@1.0.0-rc.0
 
 包含 28 个组件：
 
-通用 1
+通用 2
 
-- DragDrop 拖拽
-- Sticky 便贴
+1. DragDrop 拖拽
+1. Sticky 便贴
 
-导航 8
+导航 6
 
-- Accordion 手风琴
-- Anchor 锚点
-- BackTop 回到顶部
-- Breadcrumb 面包屑
-- Dropdown 下拉菜单
-- NavSprite 导航精灵
-- StepsGuide 步骤指引
-- Tabs 选项卡
+1. Accordion 手风琴
+1. Anchor 锚点
+1. BackTop 回到顶部
+1. Breadcrumb 面包屑
+1. NavSprite 导航精灵
+1. StepsGuide 步骤指引
 
-反馈 2
+数据录入 7
 
-- Drawer 抽屉板
-- Tooltip 提示
+1. Cascader 级联菜单
+1. ColorPicker 颜色选择器
+1. DatePickerPro 日期选择器
+1. InputIcon 图标输入框
+1. TimePicker 时间选择器
+1. Transfer 穿梭框
+1. TreeSelect 树形下拉框
 
-数据录入 10
+数据展示 4
 
-- Cascader 级联菜单
-- ColorPicker 颜色选择器
-- DatePicker 日期选择器
-- Form 表单
-- InputIcon 图标输入框
-- InputNumber 数字输入框
-- Select 下拉框
-- TimePicker 时间选择器
-- Transfer 穿梭框
-- TreeSelect 树形下拉框
-
-数据展示 7
-
-- Carousel 走马灯
-- Gantt 甘特图
-- List 列表
-- QuadrantDiagram 象限图
-- Table 表格
-- Tag 标签
-- Tree 树
+1. Carousel 走马灯
+1. Gantt 甘特图
+1. List 列表
+1. QuadrantDiagram 象限图
