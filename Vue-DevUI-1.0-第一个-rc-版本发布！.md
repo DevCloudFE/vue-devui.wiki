@@ -47,7 +47,7 @@ npm i vue-devui@1.0.0-rc.0
 1. Result 结果
 1. Tooltip 提示
 
-数据录入 14
+数据录入 13
 
 1. AutoComplete 自动补全
 1. Checkbox 复选框
