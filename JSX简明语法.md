@@ -165,9 +165,9 @@ import { renderSlot } from 'vue'
 </button>
 ```
 
-## 插槽传参
+## Scoped Slots 作用域插槽
 
-插槽是可以传参的，以下是具体的示例。
+使用作用域插槽可以实现插槽传参的，以下是具体的示例。
 
 `JSX`和`SFC`中插槽使用的写法对比。
 
