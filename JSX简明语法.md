@@ -173,11 +173,21 @@ import { renderSlot } from 'vue'
 
 `JSX`写法：
 
-```vue
+```tsx
 <d-tree data={data}>
   {{
     mySlot: (item: TreeItem) => (item.open ? <IconOpen /> : <IconClose />),
   }}
+</d-tree>
+```
+
+还可以通过`v-slots`的方式使用：
+
+```tsx
+<d-tree data={data} v-slots={{
+  mySlot: (item: TreeItem) => (item.open ? <IconOpen /> : <IconClose />),
+}}>
+  <d-tree-node>xxx</d-tree-node>
 </d-tree>
 ```
 
@@ -203,7 +213,7 @@ ctx.slots.mySlot(item)
 或者使用`renderSlot`方法，第三个参数就是要传给插槽的参数：
 
 ```
-import { renderSlot, useSlots } deom 'vue'
+import { renderSlot, useSlots } from 'vue'
 
 <button>
   { renderSlot(useSlots(), 'mySlot', item) }
