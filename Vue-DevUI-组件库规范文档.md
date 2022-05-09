@@ -3,7 +3,7 @@
 3. 演示demo规范
 4. 编码规范
 5. 组件目录/文件规范
-6. ...
+6. 样式命名规范
 
 ## 1 API表格规范
 
@@ -217,3 +217,27 @@ describe('MyComponent', () => {
 
 ```
 
+## 6 样式命名规范
+
+在`use-namespace`文件中，封装了样式命名的相关方法。样式命名采用[BEM规范](https://zhuanlan.zhihu.com/p/72631379)，`use-namespace`提供了如下几个方法：
+```js
+// 以 Button 组件为例
+
+// 创建 Button 组件的命名空间
+const ns = useNamespace('button');
+
+// 根组件一般采用此命名
+ns.b();  // devui-button
+
+// 组件内的块元素样式命名，即 BEM 规范的 Element 部分
+ns.e('content');  // devui-button__content
+
+// 组件的修饰类样式命名，即 BEM 规范的 Modifier 部分
+ns.m('primary');  // devui-button--primary
+
+// 块元素和修饰类样式组合使用
+ns.em('content', 'primary');  // devui-button__content--primary
+```
+目前`use-namespace`只封装了如上几个方法，在使用中如有新的需求可继续丰富扩展。
+
+在使用`use-namespace`重构样式命名的时候，`tsx`文件中采用如上几个方法进行重命名，`scss`中修改对应的样式名字即可。
