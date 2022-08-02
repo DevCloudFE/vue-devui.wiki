@@ -1,6 +1,6 @@
-官网：[https://vue-devui.github.io/](https://vue-devui.github.io/)
-官网(Gitee，国内用户访问该网站速度会快一些)：[https://vue-devui.gitee.io/](https://vue-devui.gitee.io/)
-报告bug/提交建议：[https://github.com/DevCloudFE/vue-devui/issues](https://github.com/DevCloudFE/vue-devui/issues)
+- 官网：[https://vue-devui.github.io/](https://vue-devui.github.io/)
+- 官网(Gitee，国内用户访问该网站速度会快一些)：[https://vue-devui.gitee.io/](https://vue-devui.gitee.io/)
+- 报告bug/提交建议：[https://github.com/DevCloudFE/vue-devui/issues](https://github.com/DevCloudFE/vue-devui/issues)
 
 ## 快速开始
 
@@ -215,4 +215,8 @@ const datePickerProValue = ref('2022年8月1日');
 - 组件在不同设备分辨率下是否正常，比如：`1366X768`的笔记本电脑上，`1920X1080`的台式机上，`2048X1536`的iPad横屏和竖屏上，是否表现都正常
 
 这个步骤对设备的要求很高，当然也可以用一些技术手段进行模拟测试。
+
+## 还可以测试什么
+
+除了组件本身，还可以对我们的官网进行测试，看是否有页面无法加载、样式错乱、逻辑错误、书写错误等，如果发现问题，也欢迎给我们提交[issue](https://github.com/DevCloudFE/vue-devui/issues)
 
