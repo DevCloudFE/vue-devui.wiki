@@ -15,6 +15,7 @@
 4. [组件单元测试编写规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%BB%84%E4%BB%B6%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83) - 待认领
 5. [组件文档API部分规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%BB%84%E4%BB%B6%E6%96%87%E6%A1%A3API%E9%83%A8%E5%88%86%E8%A7%84%E8%8C%83) - [ElsaOOo](https://github.com/ElsaOOo)
 6. [编码规范&提交规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83&%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83) - 待认领
+7. [社区响应规范](https://github.com/DevCloudFE/vue-devui/wiki/%E7%A4%BE%E5%8C%BA%E5%93%8D%E5%BA%94%E8%A7%84%E8%8C%83) - [kagol](https://github.com/kagol)
 
 文档的建设参考：
 - [Github Docs](https://github.com/github/docs)
